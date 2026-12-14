@@ -16,7 +16,7 @@
     "@11ty/eleventy": "^3.0.0",
     "eslint": "^10.0.0",
     "htmlhint": "^1.1.4",
-    "node-html-parser": "^9.0.0",
+    "node-html-parser": "^9.0.22",
     "prettier": "^3.0.0",
     "prismjs": "^1.30.0",
     "stylelint": "^17.0.0",
