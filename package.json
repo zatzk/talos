@@ -13,10 +13,10 @@
     "fmt:website": "prettier --write 'website/css/**/*.css' 'website/js/**/*.js' 'eleventy.config.js'"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy": "^3.2.0",
     "eslint": "^10.0.0",
     "htmlhint": "^1.1.4",
-    "node-html-parser": "^9.0.0",
+    "node-html-parser": "^9.0.23",
     "prettier": "^3.0.0",
     "prismjs": "^1.30.0",
     "stylelint": "^17.0.0",
